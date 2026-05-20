@@ -1,6 +1,6 @@
 # System Load Forecasting with Knowledge Distillation
 
-硕士论文：基于知识蒸馏与在线自适应的系统负载时序预测
+基于知识蒸馏与在线自适应的系统负载时序预测
 
 ## 项目结构
 
